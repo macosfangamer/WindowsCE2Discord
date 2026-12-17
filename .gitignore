@@ -1,0 +1,19 @@
+# Build output (Visual Studio 2008 / Windows CE)
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.lib
+*.exp
+*.user
+*.suo
+*.sdf
+*.opensdf
+*.aps
+*.ncb
+Debug/
+Release/
+
+# Local secrets — never commit these
+token.txt
+channel.txt

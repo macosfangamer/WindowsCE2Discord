@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="Windows-1252"?>
+<VisualStudioProject
+	ProjectType="Visual C++"
+	Version="9,00"
+	Name="WindowsCE2Discord"
+	ProjectGUID="{A1B2C3D4-E5F6-4A5B-8C7D-1E2F3A4B5C6D}"
+	RootNamespace="WindowsCE2Discord"
+	Keyword="Win32Proj"
+	TargetFrameworkVersion="196613"
+	>
+	<Platforms>
+		<Platform
+			Name="Windows CE 6.0"
+		/>
+	</Platforms>
+	<ToolFiles>
+	</ToolFiles>
+	<Configurations>
+		<Configuration
+			Name="Debug|Windows CE 6.0"
+			OutputDirectory="$(ConfigurationName)\"
+			IntermediateDirectory="$(ConfigurationName)\"
+			ConfigurationType="1"
+			CharacterSet="1"
+			>
+			<Tool Name="VCLinkerTool"
+				AdditionalDependencies="ws2_32.lib"
+				GenerateDebugInformation="true"
+				SubSystem="2"
+			/>
+			<Tool Name="VCCLCompilerTool"
+				Optimization="0"
+				PreprocessorDefinitions="WIN32;_DEBUG;_WINDOWS;_WIN32_WCE=0x600;UNDER_CE=0x600;_UNICODE;UNICODE"
+				RuntimeLibrary="1"
+				WarningLevel="3"
+			/>
+		</Configuration>
+		<Configuration
+			Name="Release|Windows CE 6.0"
+			OutputDirectory="$(ConfigurationName)\"
+			IntermediateDirectory="$(ConfigurationName)\"
+			ConfigurationType="1"
+			CharacterSet="1"
+			>
+			<Tool Name="VCLinkerTool"
+				AdditionalDependencies="ws2_32.lib"
+				GenerateDebugInformation="true"
+				SubSystem="2"
+			/>
+			<Tool Name="VCCLCompilerTool"
+				Optimization="2"
+				PreprocessorDefinitions="WIN32;NDEBUG;_WINDOWS;_WIN32_WCE=0x600;UNDER_CE=0x600;_UNICODE;UNICODE"
+				RuntimeLibrary="0"
+				WarningLevel="3"
+			/>
+		</Configuration>
+	</Configurations>
+	<References>
+	</References>
+	<Files>
+		<File
+			RelativePath=".\src\main.cpp"
+		>
+		</File>
+		<File
+			RelativePath=".\src\ui.cpp"
+		>
+		</File>
+		<File
+			RelativePath=".\src\discord_client.cpp"
+		>
+		</File>
+		<File
+			RelativePath=".\src\websocket.cpp"
+		>
+		</File>
+		<File
+			RelativePath=".\src\json.cpp"
+		>
+		</File>
+		<File
+			RelativePath=".\src\ui.h"
+		>
+		</File>
+		<File
+			RelativePath=".\src\discord_client.h"
+		>
+		</File>
+		<File
+			RelativePath=".\src\websocket.h"
+		>
+		</File>
+		<File
+			RelativePath=".\src\json.h"
+		>
+		</File>
+	</Files>
+	<Globals>
+	</Globals>
+</VisualStudioProject>

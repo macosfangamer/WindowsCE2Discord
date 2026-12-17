@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 10.00
+# Visual Studio 2008
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "WindowsCE2Discord", "WindowsCE2Discord.vcproj", "{A1B2C3D4-E5F6-4A5B-8C7D-1E2F3A4B5C6D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Windows CE 6.0 = Debug|Windows CE 6.0
+		Release|Windows CE 6.0 = Release|Windows CE 6.0
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A1B2C3D4-E5F6-4A5B-8C7D-1E2F3A4B5C6D}.Debug|Windows CE 6.0.ActiveCfg = Debug|Windows CE 6.0
+		{A1B2C3D4-E5F6-4A5B-8C7D-1E2F3A4B5C6D}.Debug|Windows CE 6.0.Build.0 = Debug|Windows CE 6.0
+		{A1B2C3D4-E5F6-4A5B-8C7D-1E2F3A4B5C6D}.Release|Windows CE 6.0.ActiveCfg = Release|Windows CE 6.0
+		{A1B2C3D4-E5F6-4A5B-8C7D-1E2F3A4B5C6D}.Release|Windows CE 6.0.Build.0 = Release|Windows CE 6.0
+	EndGlobalSection
+EndGlobal
